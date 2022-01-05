@@ -1,4 +1,4 @@
-### **Text editor (IDE)**
+### **Text editor (IDE) <code>jarvide ide</code>**
 > Have you used the linux commandline editor, nano? 
 > This discord text editor is like nano , and implements safe, 
 > reliable and fast file storing with editing and compiling 
@@ -13,8 +13,6 @@
 
 <details>
 <summary>Description</summary>
-<br>
-Usage <code>jarvide ide</code>
 
 ### **Jarvide IDE**
     How to use Ide command:
