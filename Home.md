@@ -1,4 +1,4 @@
-## Welcome to Jarvide docs
+## Welcome to Jarvide docs!
 
 Here, you can find all information about the source code, commands, features, and more.<br>
 Is something not up to date or contains incorrect information?
