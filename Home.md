@@ -25,7 +25,7 @@ Make sure to [let us know!](https://github.com/CaedenPH/Jarvide/issues "GitHub's
 │   └── utils.py
 └── bot.py</pre>
 
-### **FAQ**
+## **FAQ**
 **Jarvide frequently asked questions**
 
 **Is there a file limit?**
