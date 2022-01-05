@@ -1,5 +1,0 @@
-## **Creation of Jarvide**
-**Jarvide is a creation of pure inspiration made to solve the problems of a developer. 
-Our team has decided it was the right time and right place,
-to start developing an IDE that also has chat-bot functionalities. 
-Balanced as all things should be.** <br>
