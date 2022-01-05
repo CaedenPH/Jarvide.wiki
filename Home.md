@@ -25,6 +25,28 @@ Make sure to [let us know!](https://github.com/CaedenPH/Jarvide/issues "GitHub's
 │   └── utils.py
 └── bot.py</pre>
 
+### **FAQ**
+**Jarvide frequently asked questions**
+
+**Is there a file limit?**
+    
+    As of yet, there is no file limit and size limit. However, this might change in the future.
+
+**Why does Jarvide have premium?**
+
+    Jarvide strives to be as free as possible, however with little money to afford a better database plan, 
+    storage is limited. That is the only reason that paying for exclusive gives more files; 
+    each contribution towards the database helps alot.
+
+**Where does the money I donate go?**
+
+    All money donated goes into helping maintain and develop the bot. 
+    This includes advancing filesystems, buying better plans and stretching domains.
+
+**When will Jarvide Exclusive be released?**
+
+    We are not sure when Jarvide Exclusive will be released, maybe weeks, maybe months.
+
 ## Creation of Jarvide
 Jarvide is a creation of pure inspiration made to solve the problems of a developer. 
 Our team has decided it was the right time and right place,
