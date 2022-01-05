@@ -6,23 +6,23 @@ Is something not up to date or contains incorrect information?
 
 ## File structure
 <pre>Jarvide/src<br>
-├── cogs<br>
-│   ├── ide<br>
-│   │   ├── dialogs<br>
-│   │   │   ├── edit_view.py<br>
-│   │   │   ├── file_view.py<br>
-│   │   │   ├── navigated_saved.py<br>
-│   │   │   └── open_view.py<br>
-│   │   └── ide.py<br>
-│   ├── fun.py<br>
-│   ├── help.py<br>
-│   ├── misc.py<br>
-│   ├── mod.py<br>
-│   └── staff.py<br>
-├── utils<br>
-│   ├── confirmation.py<br>
-│   ├── paginator.py<br>
-│   └── utils.py<br>
+├── cogs
+│   ├── ide
+│   │   ├── dialogs
+│   │   │   ├── edit_view.py
+│   │   │   ├── file_view.py
+│   │   │   ├── navigated_saved.py
+│   │   │   └── open_view.py
+│   │   └── ide.py
+│   ├── fun.py
+│   ├── help.py
+│   ├── misc.py
+│   ├── mod.py
+│   └── staff.py
+├── utils
+│   ├── confirmation.py
+│   ├── paginator.py
+│   └── utils.py
 └── bot.py</pre>
 
 ## Creation of Jarvide
