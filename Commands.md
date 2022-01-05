@@ -14,16 +14,16 @@
 <details>
 <summary>Description</summary>
 
-<h3>**Jarvide IDE**</h3>
+<h3>Jarvide IDE</h3>
     How to use Ide command:
     To start: run the command; [jarvide ide]
 
-#### Note
+<h4>Note</h4>
 
     - all phases have an exit button; to open a new IDE, you have to exit your open ide. (one ide open per channel)
     - must phases have a back button which you can press to go back to the previous phase
 
-#### All phases:
+<h4>All phases:</h4>
     
     ➥: indicates what phase(s) it leads onto
 
@@ -48,7 +48,7 @@
 
 ![](https://media.discordapp.net/attachments/926115595307614252/928016476059869264/unknown.png?width=421&height=238)
 
-#### OpenFile phase:
+<h4>OpenFile phase:</h4>
 
     Buttons:
         (Upload, Github, Link, Create, Saved)
@@ -69,7 +69,7 @@
 
 ![](https://cdn.discordapp.com/attachments/926115595307614252/928009967439577108/unknown.png)
 
-#### FileView phase
+<h4>FileView phase:</h4>
 
     Buttons:
         (Read, Run, Edit, Rename, Save)
@@ -77,7 +77,7 @@
 ![](https://media.discordapp.net/attachments/926941864173645825/928017244158558228/unknown.png?width=382&height=478)
 ![](https://media.discordapp.net/attachments/926115595307614252/928010283744649216/unknown.png?width=470&height=303)
 
-#### FileSave phase
+<h4>FileSave phase:</h4>
     
     Buttons:
         (Move dir, View folder, New folder, All files, Delete, Save)
@@ -88,7 +88,7 @@
 
 ![](https://media.discordapp.net/attachments/926115595307614252/927995618264252447/unknown.png?width=465&height=274)
 
-#### EditFile phase
+<h4>EditFile phase</h4>
 
     Buttons:
         (Options, Replace, Append, Rename, Prev, Next, Undo, Redo, Save)
