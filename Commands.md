@@ -1,4 +1,4 @@
-### **Text editor (IDE) <code>jarvide ide</code>**
+# **Text editor (IDE) <code>jarvide ide</code>**
 > Have you used the linux commandline editor, nano? 
 > This discord text editor is like nano , and implements safe, 
 > reliable and fast file storing with editing and compiling 
@@ -14,12 +14,12 @@
 <details>
 <summary>Description</summary>
 
-<h4>Note</h4>
+<h2>Note</h2>
 
     - all phases have an exit button; to open a new IDE, you have to exit your open ide. (one ide open per channel)
     - must phases have a back button which you can press to go back to the previous phase
 
-<h4>All phases:</h4>
+<h2>All phases:</h2>
     
     ➥: indicates what phase(s) it leads onto
 
@@ -44,7 +44,7 @@
 
 ![](https://media.discordapp.net/attachments/926115595307614252/928016476059869264/unknown.png?width=421&height=238)
 
-<h4>OpenFile phase:</h4>
+<h2>OpenFile phase:</h2>
 
     Buttons:
         (Upload, Github, Link, Create, Saved)
@@ -65,7 +65,7 @@
 
 ![](https://cdn.discordapp.com/attachments/926115595307614252/928009967439577108/unknown.png)
 
-<h4>FileView phase:</h4>
+<h2>FileView phase:</h2>
 
     Buttons:
         (Read, Run, Edit, Rename, Save)
@@ -73,7 +73,7 @@
 ![](https://media.discordapp.net/attachments/926941864173645825/928017244158558228/unknown.png?width=382&height=478)
 ![](https://media.discordapp.net/attachments/926115595307614252/928010283744649216/unknown.png?width=470&height=303)
 
-<h4>FileSave phase:</h4>
+<h2>FileSave phase:</h2>
     
     Buttons:
         (Move dir, View folder, New folder, All files, Delete, Save)
@@ -84,7 +84,7 @@
 
 ![](https://media.discordapp.net/attachments/926115595307614252/927995618264252447/unknown.png?width=465&height=274)
 
-<h4>EditFile phase</h4>
+<h2>EditFile phase</h2>
 
     Buttons:
         (Options, Replace, Append, Rename, Prev, Next, Undo, Redo, Save)
