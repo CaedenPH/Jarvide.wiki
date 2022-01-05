@@ -10,3 +10,5 @@
 > (depending on the filetype). You can also edit the content 
 > and replace text. You can also pull and push to GitHub depending 
 > on the file/folder you uploaded.
+
+Usage `jarvide ide`
