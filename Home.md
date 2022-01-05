@@ -1,1 +1,1 @@
-Welcome to the Jarvide wiki!
+## Welcome to jarvid docs
