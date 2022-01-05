@@ -14,10 +14,6 @@
 <details>
 <summary>Description</summary>
 
-<h3>Jarvide IDE</h3>
-    How to use Ide command:
-    To start: run the command; [jarvide ide]
-
 <h4>Note</h4>
 
     - all phases have an exit button; to open a new IDE, you have to exit your open ide. (one ide open per channel)
