@@ -5,7 +5,7 @@ Is something not up to date or contains incorrect information?
 [Make sure to let us know!](https://github.com/CaedenPH/Jarvide/issues "GitHub's issues tab")
 
 ## File structure
-Jarvide/src<br>
+<pre>Jarvide/src<br>
 ├── cogs<br>
 │   ├── ide<br>
 │   │   ├── dialogs<br>
@@ -23,7 +23,7 @@ Jarvide/src<br>
 │   ├── confirmation.py<br>
 │   ├── paginator.py<br>
 │   └── utils.py<br>
-└── bot.py
+└── bot.py</pre>
 
 ## Creation of Jarvide
 Jarvide is a creation of pure inspiration made to solve the problems of a developer. 
