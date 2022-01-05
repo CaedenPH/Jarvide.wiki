@@ -14,11 +14,11 @@
 <details>
 <summary>Description</summary>
 
-### **Jarvide IDE**
+<h3>**Jarvide IDE**</h3>
     How to use Ide command:
     To start: run the command; [jarvide ide]
 
-#### Note:
+#### Note
 
     - all phases have an exit button; to open a new IDE, you have to exit your open ide. (one ide open per channel)
     - must phases have a back button which you can press to go back to the previous phase
