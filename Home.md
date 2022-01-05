@@ -2,7 +2,7 @@
 
 Here, you can find all information about the source code, commands, features, and more.<br>
 Is something not up to date or contains incorrect information?
-[Make sure to let us know!](https://github.com/CaedenPH/Jarvide/issues "GitHub's issues tab")
+Make sure to [let us know!](https://github.com/CaedenPH/Jarvide/issues "GitHub's issues tab")
 
 ## File structure
 <pre>Jarvide/src
