@@ -25,6 +25,20 @@ Make sure to [let us know!](https://github.com/CaedenPH/Jarvide/issues "GitHub's
 │   └── utils.py
 └── bot.py</pre>
 
+## Categories
+
+- IDE
+  - [**Source Code**](https://github.com/CaedenPH/Jarvide/blob/main/src/cogs/ide/ide.py#10)
+  - [**Docs**](https://github.com/CaedenPH/Jarvide/wiki/Commands#text-editor-ide-jarvide-ide)
+- Fun
+  - [**Source Code**](https://github.com/CaedenPH/Jarvide/blob/main/src/cogs/fun.py#96)
+- Help
+  - [**Source Code**](https://github.com/CaedenPH/Jarvide/blob/main/src/cogs/help.py#6)
+- Misc
+  - [**Source Code**](https://github.com/CaedenPH/Jarvide/blob/main/src/cogs/misc.py#10)
+- Moderation
+  - [**Source Code**](https://github.com/CaedenPH/Jarvide/blob/main/src/cogs/mod.py#10)
+
 ## **FAQ**
 **Jarvide frequently asked questions**
 
